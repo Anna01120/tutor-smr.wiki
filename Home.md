@@ -147,7 +147,7 @@ footer {
 </div>
 
 <footer>
-&copy; <?php echo date("Y"); ?> Иван Иванов. Все права защищены.
+&copy; <?php echo date("Y"); ?> Кристина Васильевна. Все права защищены.
 </footer>
 
 </body>
